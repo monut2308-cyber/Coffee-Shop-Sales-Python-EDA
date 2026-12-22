@@ -25,4 +25,12 @@ Analyzed **149,116 coffee shop transactions** across 3 New York locations (**Ast
 3. **Review Low-Performing SKUs:** Evaluate reducing inventory or bundling slow-moving items like Green beans with popular coffee products.
 
 ## 📊 Visual Previews
-*(Yahan apne `images/` folder se chart links add karna, e.g., `![Weekday vs Weekend](images/weekday_vs_weekend.png)`)*
+
+### Weekday vs. Weekend (Average Daily Revenue)
+![Weekday vs Weekend](weekday%20vs%20weekend.png)
+
+### Top 10 Products by Revenue
+![Top 10 Products](Top%2010%20product.png)
+
+### Product Category Dashboard
+![Product Dashboard](Product%20dashboard.png)
